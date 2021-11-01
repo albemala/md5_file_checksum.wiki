@@ -1,0 +1,3 @@
+- Increase package version
+- Push changes to repo and tag commit
+- Execute `dart pub publish`
