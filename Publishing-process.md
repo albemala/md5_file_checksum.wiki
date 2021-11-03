@@ -1,4 +1,4 @@
-- Increase package version
+- Increase package version using script `dart scripts/set-version.dart x.y.z`
 - Update changelog
 - Push changes to repo and tag commit
-- Execute `dart pub publish`
+- Execute `bash scripts/publish.bash` to publish
